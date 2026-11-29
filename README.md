@@ -7,7 +7,6 @@
 * **IDE:** [JetBrains Rider](https://jetbrains.com) (рекомендуется) или Visual Studio.
 * **Git:** [Скачать Git](https://git-scm.com)
 
-
 ## Карта курса (Лекции и контрольные)
 
 ### Часть 1: Web API (backend)
@@ -27,6 +26,12 @@
 * [Лекция 8. CRUD на Razor Pages.](./lectures/08-razor-pages/README.md)
 * [Лекция 9. Razor Pages: вывод связанных сущностей, валидация, bootstrap.](./lectures/09-validation/README.md)
 * [Контрольная 3. Разработка CRUD-приложения на ASP.NET Core Razor Pages](./labs/03-razor-pages/README.md)
+
+### Часть 4: Конвейер обработки запросов, безопасность и развертывание веб-приложений
+* [Лекция 10. Middleware и фильтры в ASP.NET Core.](./lectures/10-middleware/README.md)
+* [Лекция 11. Аутентификация и авторизация.](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+* [Лекция 12. Локальный деплой и запуск вне IDE.](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+* [Контрольная 4](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 
 ## Структура этого репозитория
 ```
