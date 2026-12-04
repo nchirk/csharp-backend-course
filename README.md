@@ -29,7 +29,7 @@
 
 ### Часть 4: Конвейер обработки запросов, безопасность и развертывание веб-приложений
 * [Лекция 10. Middleware и фильтры в ASP.NET Core.](./lectures/10-middleware/README.md)
-* [Лекция 11. Аутентификация и авторизация.](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+* [Лекция 11. Аутентификация и авторизация.](./lectures/11-auth/README.md)
 * [Лекция 12. Локальный деплой и запуск вне IDE.](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 * [Контрольная 4](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 

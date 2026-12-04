@@ -1,0 +1,25 @@
+@if (User.Identity?.IsAuthenticated == true)
+{
+    <li class="nav-item d-flex align-items-center me-3">
+        <span class="navbar-text text-dark">
+            👤 <strong>@(User.FindFirst("FullName")?.Value ?? User.Identity.Name)</strong>
+            <span class="badge bg-info text-dark ms-1">
+                @User.FindFirst(System.Security.Claims.ClaimTypes.Role)?.Value
+            </span>
+        </span>
+    </li>
+    <li class="nav-item">
+        <form method="post" asp-page="/Account/Logout">
+            <button type="submit" class="btn btn-outline-danger btn-sm">Выйти</button>
+        </form>
+    </li>
+}
+else
+{
+    <li class="nav-item me-2">
+        <a class="btn btn-outline-primary btn-sm" asp-page="/Account/Login">Вход</a>
+    </li>
+    <li class="nav-item">
+        <a class="btn btn-primary btn-sm" asp-page="/Account/Register">Регистрация</a>
+    </li>
+}

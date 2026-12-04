@@ -1,0 +1,13 @@
+@page
+@model StudentRazorPages.Account.AccessDenied
+
+@{
+    ViewData["Title"] = "Доступ запрещен";
+}
+
+<div class="alert alert-danger mt-4" role="alert">
+    <h4 class="alert-heading">Доступ запрещен (Ошибка 403)</h4>
+    <p>У вашей учетной записи недостаточно прав для просмотра этой страницы или выполнения данного действия.</p>
+    <hr>
+    <a asp-page="/Students/Index" class="btn btn-outline-danger">Вернуться к списку студентов</a>
+</div>
