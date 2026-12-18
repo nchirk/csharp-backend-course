@@ -58,7 +58,7 @@ https://github.com/nchirk/csharp-backend-course/tree/main/labs/04-pipeline-and-d
     - Ограничьте доступ к странице редактирования студентов (`/Students/Update`) только для роли `"Admin"` (`[Authorize(Roles = "Admin")]`).
 2. **Собственный Middleware (`UserActivityMiddleware`):**
     - Создайте в папке `Middleware` отдельный класс `UserActivityMiddleware` (с конструктором, принимающим `RequestDelegate`, и методом `InvokeAsync`).
-    - Middleware должен выводить в консоль (или логгер) строку формата: `User [логин пользователя]: [HTTP-метод GET/POST] [URL]` (логин брать из `context.User.Identity?.Name`). Если пользователь не вошел в систему, выведите "Anonymous" (`Identity` будет пустым или `Identity.IsAuthenticated` будет `false`).
+    - Middleware должен выводить в консоль (или логгер) строку формата: `User [логин пользователя]: [HTTP-метод GET/POST] [URL]` (логин брать из `context.User.Identity?.Name`). Если пользователь не вошел в систему, выведите "Anonymous" (`Identity.Name` будет пустым или `Identity.IsAuthenticated` будет `false`).
     - Подключите свой Middleware в `Program.cs` так, чтобы он корректно определял имя авторизованного пользователя. Обратите внимание на порядок Middleware: аутентификация уже должна отработать!
     
 > **По желанию вы можете сделать так, чтобы  middleware не срабатывал на статические файлы (CSS/JS):**
