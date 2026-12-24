@@ -33,6 +33,9 @@
 * [Лекция 12. Локальный деплой и запуск вне IDE.](./lectures/12-deploy/README.md)
 * [Контрольная 4. Настройка авторизации, создание middleware и публикация приложения.](./labs/04-pipeline-and-deploy/README.md)
 
+### Бонус
+* [Разработка Telegram-бота на ASP.NET Core Web API (Webhooks и публикация)](./lectures/13-bot/README.md)
+
 ## Структура этого репозитория
 ```
 csharp-backend-course/
