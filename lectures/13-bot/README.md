@@ -226,7 +226,7 @@ using Telegram.Bot.Types;
 namespace StudentTelegramBot.Controllers;
 
 [ApiController]
-[Route("api/[controller]")]
+[Route("[controller]")]
 public class BotController(
     ITelegramBotClient botClient,
     IConfiguration configuration,
