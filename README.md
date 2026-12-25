@@ -36,6 +36,9 @@
 ### Бонус
 * [Разработка Telegram-бота на ASP.NET Core Web API (Webhooks и публикация)](./lectures/13-bot/README.md)
 
+### Зачет
+* [Задание на зачет, вариант 1](./exam/01/README.md)
+
 ## Структура этого репозитория
 ```
 csharp-backend-course/
